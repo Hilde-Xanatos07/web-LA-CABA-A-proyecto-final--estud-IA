@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LA CABAÑA CAFE BAR ROCK</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #1c1c1c;
+      color: rgb(247, 211, 8);
+    }
+    .navbar, .footer {
+      background-color: #5e0707;
+    }
+    .nav-link, .navbar-brand {
+      color: gold;
+    }
+    .nav-link:hover {
+      color: #ff4757;
+    }
+    .carousel-item img {
+      height: 80vh;
+      object-fit: cover;
+    }
+    .carousel-small img {
+      height: 300px;
+      object-fit: cover;
+    }
+    .section-title {
+      border-bottom: 2px solid #ff4757;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .footer {
+      padding: 20px 0;
+      text-align: center;
+    }
+    .navbar-logo {
+      height: 40px;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <img src="img/LOGO-SOLO_Mesa de trabajo 1.png" width="100px" height="100px">
+        LA CABAÑA CAFÉ BAR ROCK
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Carta</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#clientes">Clientes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</body>
+
+<style>
+  .navbar-brand {
+    font-size: 34px;              /* Tamaño más grande */
+    font-family: Impact, sans-serif; /* Fuente Impact */
+    font-weight: bold;            /* Texto más grueso */
+  }
+</style>
+
+  
+        
+     <!-- Inicio - Carrusel -->
+<section id="inicio" class="mt-5 pt-5">
+  <!-- Estilo personalizado para las imágenes del carrusel -->
+  <style>
+    .carousel-img {
+      max-height: 300px; /* Limita la altura máxima para las imágenes */
+      width: 100%; /* Asegura que la imagen ocupe el ancho completo */
+      object-fit: contain; /* Ajusta la imagen sin recortarla */
+    }
+
+    @media (max-width: 768px) {
+      .carousel-img {
+        max-height: 200px; /* Tamaño más pequeño en pantallas móviles */
+      }
+    }
+  </style>
+
+  <div id="carouselRock" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/banner-2025_Mesa de trabajo 1.jpg" class="d-block w-100 carousel-img" alt="bar">
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner-2025-1_Mesa de trabajo 1.jpg" class="d-block w-100 carousel-img" alt="bar">
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner-2025-2_Mesa de trabajo 1.jpg" class="d-block w-100 carousel-img" alt="music">
+      </div>
+    </div>
+
+    <!-- Controles del carrusel -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRock" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselRock" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</section>
+
+
+
+  <!-- Nosotros -->
+<section id="nosotros" class="container py-5">
+  <h2 class="section-title">Nosotros</h2>
+  <p class="mt-3">Somos un café bar con alma rockera, donde la música, las bebidas y las buenas vibras se fusionan. Desde 2020 encendemos la noche con conciertos, bebidas únicas y la mejor compañía.</p>
+  
+  <div id="carouselNosotros" class="carousel slide carousel-big" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!-- Primera imagen: activa -->
+      <div class="carousel-item active">
+        <div class="d-flex justify-content-center">
+          <img src="img/Gato_visita.jpeg" class="d-block w-100" alt="Imagen 1" style="object-fit: contain; height: 600px;">
+        </div>
+      </div>
+      <!-- Segunda imagen -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="img/gente_5.jpeg" class="d-block w-100" alt="Imagen 2">
+        </div>
+      </div>
+      <!-- Tercera imagen -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="img/talero.jpeg" class="d-block w-100" alt="Imagen 3">
+        </div>
+      </div>
+      <!-- Cuarta imagen -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="img/gente_14.jpeg" class="d-block w-100" alt="Imagen 4">
+        </div>
+      </div>
+      <!-- Quinta imagen: activa -->
+      <div class="carousel-item active">
+        <div class="d-flex justify-content-center">
+          <img src="img/gente_27.jpeg" class="d-block w-100" alt="Imagen 1" style="object-fit: contain; height: 600px;">
+        </div>
+      </div>
+      <!-- Sexta imagen -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="img/gente_3.jpeg" class="d-block w-100" alt="Imagen 2">
+        </div>
+      </div>
+      <!-- Septima imagen -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="img/gente_4.jpeg" class="d-block w-100" alt="Imagen 3">
+        </div>
+      </div>
+      <!-- Octava imagen -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="img/gente_11.jpeg" class="d-block w-100" alt="Imagen 4">
+        </div>
+      </div>
+    </div>
+
+    <!-- Controles del carrusel -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselNosotros" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselNosotros" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</section>
+
+
+  <!-- Carta (Menú y Bebidas) -->
+<section id="menu" class="container py-5">
+  <h2 class="section-title">Nuestra Carta</h2>
+  <ul class="nav nav-tabs mt-4" id="menuTabs" role="tablist">
+    <li class="nav-item">
+      <button class="nav-link active" id="comidas-tab" data-bs-toggle="tab" data-bs-target="#comidas" type="button" role="tab">CARTA 2026</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" id="bebidas-tab" data-bs-toggle="tab" data-bs-target="#bebidas" type="button" role="tab">BEBIDAS</button>
+    </li>
+  </ul>
+
+  <div class="tab-content mt-3">
+    <!-- COMIDAS -->
+    <div class="tab-pane fade show active" id="comidas" role="tabpanel">
+      <ul>
+        
+
+      <!-- Imágenes miniatura en fila -->
+      <div class="container py-5">
+        <div class="row">
+          <!-- Imagen 1 -->
+          <div class="col-6">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal1">
+              <img src="img/carta-la cabaña-2024_Mesa de trabajo 1.jpg" class="img-thumbnail" alt="Carta la Cabaña 2024 - Imagen 1" style="max-width: 100%; height: auto;">
+            </a>
+          </div>
+          <!-- Imagen 2 -->
+          <div class="col-6">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal2">
+              <img src="img/carta-la cabaña-2024-02.jpg" class="img-thumbnail" alt="Carta la Cabaña 2024 - Imagen 2" style="max-width: 100%; height: auto;">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Imagen 1 -->
+      <div class="modal fade" id="imageModal1" tabindex="-1" aria-labelledby="imageModalLabel1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="imageModalLabel1">Imagen: Carta la Cabaña 2024</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="img/carta-la cabaña-2024_Mesa de trabajo 1.jpg" class="img-fluid rounded" alt="Carta la Cabaña 2024 - Imagen 1">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Imagen 2 -->
+      <div class="modal fade" id="imageModal2" tabindex="-1" aria-labelledby="imageModalLabel2" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="imageModalLabel2">Imagen: Carta la Cabaña 2024</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="img/carta-la cabaña-2024-02.jpg" class="img-fluid rounded" alt="Carta la Cabaña 2024 - Imagen 2">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   <!-- Galería de Bebidas -->
+<div class="d-flex flex-wrap justify-content-center gap-4 mt-4">
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida1">
+    <img src="img/Frapuccino.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Frapuccino">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida2">
+    <img src="img/Daikiri de fresa_1.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Daikiri de fresa">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida3">
+    <img src="img/Tequila sunrise_2.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Tequila Sunrise">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida4">
+    <img src="img/Cappuccino_2.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Cappuccino">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida5">
+    <img src="img/grape soda.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Grape Soda">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida6">
+    <img src="img/Laguna azúl.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Laguna Azul">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida7">
+    <img src="img/Limonada de coco.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Limonada de Coco">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida8">
+    <img src="img/Lyche_soda.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Lyche Soda">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida9">
+    <img src="img/Michelada.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Michelada">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida10">
+    <img src="img/Margarita.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Margarita">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida11">
+    <img src="img/frappuccino_4.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Frapuccino 4">
+  </a>
+  <a href="#" data-bs-toggle="modal" data-bs-target="#modalBebida12">
+    <img src="img/Ceresoda.jpeg" class="img-fluid rounded shadow" style="max-width: 300px;" alt="Ceresoda">
+  </a>
+</div>
+
+<!-- Modales -->
+<div class="modal fade" id="modalBebida1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Frapuccino.jpeg" class="img-fluid rounded" alt="Frapuccino"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Daikiri de fresa_1.jpeg" class="img-fluid rounded" alt="Daikiri de fresa"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida3" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Tequila sunrise_2.jpeg" class="img-fluid rounded" alt="Tequila Sunrise"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida4" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Cappuccino_2.jpeg" class="img-fluid rounded" alt="Cappuccino"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida5" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/grape soda.jpeg" class="img-fluid rounded" alt="Grape Soda"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida6" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Laguna azúl.jpeg" class="img-fluid rounded" alt="Laguna Azul"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida7" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Limonada de coco.jpeg" class="img-fluid rounded" alt="Limonada de Coco"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida8" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Lyche_soda.jpeg" class="img-fluid rounded" alt="Lyche Soda"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida9" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Michelada.jpeg" class="img-fluid rounded" alt="Michelada"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida10" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Margarita.jpeg" class="img-fluid rounded" alt="Margarita"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida11" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/frappuccino_4.jpeg" class="img-fluid rounded" alt="Frapuccino 4"></div></div></div>
+</div>
+<div class="modal fade" id="modalBebida12" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="modal-body"><img src="img/Ceresoda.jpeg" class="img-fluid rounded" alt="Ceresoda"></div></div></div>
+</div>
+
+
+  <!-- Servicios -->
+<section id="servicios" class="container py-5">
+  <h2 class="section-title">Servicios</h2>
+  <ul class="mt-3">
+    <li>Toques de música en vivo.</li>
+    <li>Reservas para eventos privados.</li>
+    <li>Promociones del día.</li>
+    <li>Shows de stand up comedy.</li>
+    <li>Eventos de tatuaje.</li>
+    <li>Parches de videojuegos</li>
+  </ul>
+  
+  <div id="carouselServicios" class="carousel slide carousel-small mt-3" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/videojuegos y bebidas.jpeg" class="d-block w-100" alt="Servicios - Videojuegos y Bebidas" style="object-fit: contain;">
+      </div>
+      
+      <div class="carousel-item">
+        <img src="img/gente_12.jpeg" class="d-block w-100" alt="Servicios - Videojuegos" style="object-fit: contain;">
+      </div>
+      <div class="carousel-item">
+        <img src="img/Frappuccinos_5.jpeg" class="d-block w-100" alt="Servicios - Chef Felipe" style="object-fit: contain;">
+      </div>
+    </div>
+    
+    <!-- Controles del carrusel -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselServicios" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselServicios" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+ <!-- Clientes -->
+<section id="clientes" class="container py-5">
+  <h2 class="section-title">Clientes</h2>
+  <p class="mt-3">“¡El mejor ambiente rockero en el norte Juan P.</p>
+  <p>“Vengo todos los viernes, la música en vivo es brutal” – Carla M.</p>
+
+  <!-- Fila 1 -->
+  <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+    <!-- Imagen 1 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente1">
+      <img src="img/xiomara.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 1">
+    </a>
+
+    <!-- Imagen 2 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente2">
+      <img src="img/elizabeth.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 2">
+    </a>
+
+    <!-- Imagen 3 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente3">
+      <img src="img/Viviana.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 3">
+    </a>
+  </div>
+
+  <!-- Fila 2 -->
+  <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+    <!-- Imagen 4 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente4">
+      <img src="img/Ttiana_2.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 4">
+    </a>
+
+    <!-- Imagen 5 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente5">
+      <img src="img/Amigos_parche.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 5">
+    </a>
+
+    <!-- Imagen 6 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente6">
+      <img src="img/brindis.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 6">
+    </a>
+  </div>
+
+  <!-- Fila 3 -->
+  <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+    <!-- Imagen 7 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente7">
+      <img src="img/gente_9.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 7">
+    </a>
+
+    <!-- Imagen 8 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente8">
+      <img src="img/gente_15.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 8">
+    </a>
+
+    <!-- Imagen 9 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente9">
+      <img src="img/gente_17.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 9">
+    </a>
+  </div>
+
+  <!-- Fila 4 -->
+  <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+    <!-- Imagen 10 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente10">
+      <img src="img/gente_18.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 10">
+    </a>
+
+    <!-- Imagen 11 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente11">
+      <img src="img/gente_19.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 11">
+    </a>
+
+    <!-- Imagen 12 -->
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalCliente12">
+      <img src="img/perro.jpeg" class="img-thumbnail" style="width: 150px;" alt="Cliente 12">
+    </a>
+  </div>
+
+  <!-- Modales para ver las imágenes ampliadas -->
+
+  <!-- Modal para Cliente 1 -->
+  <div class="modal fade" id="modalCliente1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/xiomara.jpeg" class="img-fluid rounded" alt="Cliente 1">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 2 -->
+  <div class="modal fade" id="modalCliente2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/elizabeth.jpeg" class="img-fluid rounded" alt="Cliente 2">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 3 -->
+  <div class="modal fade" id="modalCliente3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/Viviana.jpeg" class="img-fluid rounded" alt="Cliente 3">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 4 -->
+  <div class="modal fade" id="modalCliente4" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/Ttiana_2.jpeg" class="img-fluid rounded" alt="Cliente 4">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 5 -->
+  <div class="modal fade" id="modalCliente5" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/Amigos_parche.jpeg" class="img-fluid rounded" alt="Cliente 5">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 6 -->
+  <div class="modal fade" id="modalCliente6" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/brindis.jpeg" class="img-fluid rounded" alt="Cliente 6">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 7 -->
+  <div class="modal fade" id="modalCliente7" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/gente_9.jpeg" class="img-fluid rounded" alt="Cliente 7">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 8 -->
+  <div class="modal fade" id="modalCliente8" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/gente_15.jpeg" class="img-fluid rounded" alt="Cliente 8">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 9 -->
+  <div class="modal fade" id="modalCliente9" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/gente_17.jpeg" class="img-fluid rounded" alt="Cliente 9">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 10 -->
+  <div class="modal fade" id="modalCliente10" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/gente_18.jpeg" class="img-fluid rounded" alt="Cliente 10">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 11 -->
+  <div class="modal fade" id="modalCliente11" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/gente_19.jpeg" class="img-fluid rounded" alt="Cliente 11">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para Cliente 12 -->
+  <div class="modal fade" id="modalCliente12" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <img src="img/perro.jpeg" class="img-fluid rounded" alt="Cliente 12">
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+  <!-- Contacto -->
+  <section id="contacto" class="container py-5">
+    <h2 class="section-title">Contacto</h2>
+    <form class="mt-3">
+      <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input type="text" class="form-control" id="nombre" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Correo</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label for="mensaje" class="form-label">Mensaje</label>
+        <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-danger">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Ubicación -->
+  <section id="ubicacion" class="container py-5">
+    <h2 class="section-title">Ubicación</h2>
+    <div class="mt-3">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12537.518093520881!2d-75.563008!3d6.2980096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e442f2508555407%3A0x603dbc41d3c01562!2sLA%20CABA%C3%91A%20-%20caf%C3%A9%20bar%20rock!5e1!3m2!1ses!2sco!4v1746836101486!5m2!1ses!2sco" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Rock Café Bar | Síguenos en redes sociales</p>
+    <a href="https://www.instagram.com/lacabanarockera/" target="_blank" aria-label="Instagram">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" width="24" height="24">
+    </a>
+    <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="24" height="24">
+    </a>
+    <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok">
+      <img src="https://cdn-icons-png.flaticon.com/512/3046/3046122.png" alt="TikTok" width="24" height="24">
+    </a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+
